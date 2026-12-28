@@ -2,9 +2,9 @@
 
 聚會用動畫抽籤原型。完整說明與給 AI Agent 的交接請讀：
 
-👉 **[AGENT_HANDOFF.md](./AGENT_HANDOFF.md)**  
-👉 [PROJECT_NOTES.md](./PROJECT_NOTES.md)  
-👉 企劃 GDD：`/Users/longxia7hao/Heroes_Fate_GDD/GDD.md`
+👉 **[BRAIN.md](./BRAIN.md)** — 共用腦，濃縮過的地雷與經驗，先讀這份  
+👉 [PROJECT_NOTES.md](./PROJECT_NOTES.md) — 目前狀態與變更日誌  
+👉 [CLAUDE.md](./CLAUDE.md) — 專案鐵則（每個 session 自動載入）
 
 ## 快速啟動
 

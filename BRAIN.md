@@ -547,7 +547,16 @@ python3 tools/sync_posters.py --check    # 只比對，有落差 exit 1（收工
 
 ---
 
-## 工具速查
+## 工具速查（⚠️ `tools/` 已於 2026-12-28 收尾時刪除）
+
+**先還原再用** —— 18 支腳本都還在 git 歷史裡，`62e030f`（v1.114）是最後一個有它們的 commit：
+
+```bash
+git checkout 62e030f -- tools/          # 整個資料夾還原
+git show 62e030f:tools/sync_build.py    # 只看某一支
+```
+
+還原後的用法：
 
 ```bash
 python3 tools/replace_hero_videos.py <id> --finish --wait/--confirm/--attack/--final/--victory <檔案>
@@ -557,7 +566,11 @@ python3 tools/gen_asset_versions.py                          # 重算逐檔雜�
 python3 tools/sync_posters.py [--check]                      # poster 對齊現行影片（換片／重壓後必跑）
 python3 tools/sync_build.py                                  # 版本印記同步到 build.txt
 python3 tools/slow_server.py --port 8901 --kbps 130 --webm-dir <dir>   # 測試伺服器
+node   tools/test_audio_cleanup.cjs                          # 唯一的回歸測試（動 audioDirector 前跑）
 ```
+
+**沒還原也要做的事**：換素材後 `js/assetVersions.js` 的雜湊表與 `index.html` 的 `?v=` 一定要更新，
+改版後 `index.html` 的 `.build-stamp` 與 `build.txt` 必須一字不差 —— 不然玩家收不到更新。
 
 **雲端讀不到 Google Drive**（連接器登入的是別的帳號）。素材要嘛睿哥貼到對話裡，要嘛在 Mac 上做。
 
@@ -571,7 +584,6 @@ python3 tools/slow_server.py --port 8901 --kbps 130 --webm-dir <dir>   # 測試�
   真正的 STALL 與實測網速畫在畫面上。**沒有它就只能靠螢幕錄影反推，v1.80〜v1.88
   八個版本都是這樣猜錯的。** 看的時候務必認 A／B 標記：舞台是兩顆 `<video>` 交替，
   不分清楚就會把「另一顆在預抓」誤讀成「這顆在重抓」。
-- `AGENT_HANDOFF.md` 的數字是 2026-08-01 的（當時 13 角、v0.94），**當背景讀，別當現況**。
 
 ---
 
