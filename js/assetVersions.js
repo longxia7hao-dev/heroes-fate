@@ -225,7 +225,6 @@ window.HF_ASSET_V = {
 "assets/audio/sfx/ui_whoosh.mp3":"49fb2a81fc",
 "assets/audio/sfx/victory_fanfare.mp3":"4b2f6e7ab6",
 "assets/audio/sfx/wheel_hit.mp3":"d9e114f45c",
-"assets/boss_model_v2.png":"13acf17176",
 "assets/boss_model_v3.png":"c0c3a251a0",
 "assets/boss_model_v3.webp":"56887d24c5",
 "assets/bg_battle_arena_v2.jpg":"177525d735"

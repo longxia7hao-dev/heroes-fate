@@ -70,7 +70,7 @@ cloudflared tunnel --url http://127.0.0.1:8888 --no-autoupdate
 ```
 
 輸出的 `https://xxxx.trycloudflare.com` 即公開網址。  
-**每次重開隧道網址會變**；見 `PHONE_ONLINE.txt`。
+正式網址是 GitHub Pages：<https://longxia7hao-dev.github.io/heroes-fate/>（push 到 `main` 自動上線）。
 
 備援：`npx localtunnel --port 8888`（可能有驗證頁，較不穩）。
 
@@ -110,7 +110,6 @@ Heroes_Fate/
 │   ├── ref_battle.mp4（本機 legacy 原片；runtime／版控皆不使用）
 │   └── ...
 ├── PROJECT_NOTES.md        # 輕量共享筆記（多 AI 協作用）
-├── PHONE_ONLINE.txt        # 公開網址備忘
 ├── AGENT_HANDOFF.md        # 本檔
 └── README.md
 ```

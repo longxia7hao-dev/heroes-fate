@@ -15,4 +15,6 @@ python3 -m http.server 8888 --bind 0.0.0.0
 
 開：http://127.0.0.1:8888/index.html
 
-手機請用區網 IP 或 Cloudflare 隧道（見 `PHONE_ONLINE.txt`），**不要用 127.0.0.1**。
+手機請用區網 IP，**不要用 127.0.0.1**。
+
+正式網址（push 到 `main` 就自動上線）：<https://longxia7hao-dev.github.io/heroes-fate/>
